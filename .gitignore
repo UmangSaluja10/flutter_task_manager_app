@@ -33,3 +33,6 @@ lib/firebase_options.dart
 **/ios/**/**xcuserdata
 **/ios/.generated/
 **/ios/Flutter/.last_build_id
+
+android/app/google-services.json
+lib/firebase_options.dart
